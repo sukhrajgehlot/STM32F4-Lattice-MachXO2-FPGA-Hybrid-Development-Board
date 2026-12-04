@@ -1,0 +1,24 @@
+# Nested separate repository
+STM32F4-Lattice-MachXO2-FPGA-Hybrid-Development-Board/
+
+# KiCad temporary, lock, and backup files
+*.lck
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+fp-info-cache
+*.tmp
+*.bak
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini

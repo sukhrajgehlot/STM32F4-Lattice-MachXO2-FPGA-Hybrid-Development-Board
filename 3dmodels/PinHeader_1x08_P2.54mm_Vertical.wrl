@@ -1,0 +1,147 @@
+#VRML V2.0 utf8
+Group { children [
+Transform {
+        translation 0 0 1.25
+        children [
+            Shape {
+                appearance Appearance {
+        material Material {
+            diffuseColor 0.120 0.120 0.120
+            specularColor 0.100 0.100 0.100
+            shininess 0.20
+            transparency 0.00
+        }
+    }
+                geometry Box { size 2.54 20.32 2.5 }
+            }
+        ]
+    }
+Transform {
+                translation 0.000 -8.890 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 -6.350 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 -3.810 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 -1.270 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 1.270 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 3.810 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 6.350 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+Transform {
+                translation 0.000 8.890 3.0
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.750 0.150
+            specularColor 0.950 0.850 0.300
+            shininess 0.90
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 0.64 0.64 8.0 }
+                    }
+                ]
+            }
+]}

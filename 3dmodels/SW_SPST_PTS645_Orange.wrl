@@ -1,0 +1,116 @@
+#VRML V2.0 utf8
+Group { children [
+Transform {
+        translation 0 0 1.2
+        children [
+            Shape {
+                appearance Appearance {
+        material Material {
+            diffuseColor 0.150 0.150 0.150
+            specularColor 0.100 0.100 0.100
+            shininess 0.20
+            transparency 0.00
+        }
+    }
+                geometry Box { size 6.0 6.0 2.4 }
+            }
+        ]
+    }
+Transform {
+        translation 0 0 2.45
+        children [
+            Shape {
+                appearance Appearance {
+        material Material {
+            diffuseColor 0.800 0.800 0.850
+            specularColor 0.900 0.900 0.900
+            shininess 0.80
+            transparency 0.00
+        }
+    }
+                geometry Box { size 5.8 5.8 0.1 }
+            }
+        ]
+    }
+Transform {
+        translation 0 0 3.0
+        rotation 1 0 0 1.5708
+        children [
+            Shape {
+                appearance Appearance {
+        material Material {
+            diffuseColor 0.900 0.500 0.100
+            specularColor 0.400 0.400 0.400
+            shininess 0.50
+            transparency 0.00
+        }
+    }
+                geometry Cylinder { radius 1.5 height 1.2 }
+            }
+        ]
+    }
+Transform {
+                translation -3.5 -2.25 0.2
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.850 0.850 0.880
+            specularColor 0.900 0.900 0.900
+            shininess 0.80
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 1.2 0.8 0.2 }
+                    }
+                ]
+            }
+Transform {
+                translation -3.5 2.25 0.2
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.850 0.850 0.880
+            specularColor 0.900 0.900 0.900
+            shininess 0.80
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 1.2 0.8 0.2 }
+                    }
+                ]
+            }
+Transform {
+                translation 3.5 -2.25 0.2
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.850 0.850 0.880
+            specularColor 0.900 0.900 0.900
+            shininess 0.80
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 1.2 0.8 0.2 }
+                    }
+                ]
+            }
+Transform {
+                translation 3.5 2.25 0.2
+                children [
+                    Shape {
+                        appearance Appearance {
+        material Material {
+            diffuseColor 0.850 0.850 0.880
+            specularColor 0.900 0.900 0.900
+            shininess 0.80
+            transparency 0.00
+        }
+    }
+                        geometry Box { size 1.2 0.8 0.2 }
+                    }
+                ]
+            }
+]}
